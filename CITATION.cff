@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: LighteR
+repository-code: https://github.com/ASSERT-KTH/LighteR
+authors:
+- family-names: Etemadi
+  given-names: Khashayar
+- family-names: Tarighat
+  given-names: Niloofar
+- family-names: Yadav
+  given-names: Siddharth
+- family-names: Martinez
+  given-names: Matias
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: Estimating the potential of program repair search spaces with commit analysis
+  authors:
+  - family-names: Etemadi
+    given-names: Khashayar
+  - family-names: Tarighat
+    given-names: Niloofar
+  - family-names: Yadav
+    given-names: Siddharth
+  - family-names: Martinez
+    given-names: Matias
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2022
+  journal: Journal of Systems and Software
+  doi: 10.1016/j.jss.2022.111263
+  url: https://arxiv.org/abs/2007.06986
+  identifiers:
+  - type: other
+    value: arXiv:2007.06986
